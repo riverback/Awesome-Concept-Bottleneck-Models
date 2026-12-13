@@ -102,6 +102,7 @@ The original Concept Bottleneck Model maps each concept to a single (probabilist
 | Publication | Paper Title                                                  |              Code/Project               |
 | :---------: | ------------------------------------------------------------ | :-------------------------------------: |
 |    AAAI     | [Flexible Concept Bottleneck Model](https://arxiv.org/pdf/2511.06678) | [Code](https://github.com/deepopo/FCBM) |
+|    AAAI     | [Partially Shared Concept Bottleneck Models](https://arxiv.org/abs/2511.22170) | [Code](https://github.com/7494zdl/PS-CBM) |
 |             |                                                              |                                         |
 
 ### 2025
